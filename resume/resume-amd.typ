@@ -1,6 +1,5 @@
 #import "@preview/basic-resume:0.2.9": *
 
-// Put your personal information here, replacing mine
 #let name = "Liam Hanrahan"
 #let email = "liamh@mit.edu"
 #let github = "github.com/outercloudstudio"
@@ -22,9 +21,7 @@
 
 #place(
   top + left,
-  pad(top: -20pt,
-    image("outer-cloud-art-light.png", width: 50pt)
-  )
+  pad(top: -20pt, image("outer-cloud-art-light.png", width: 50pt)),
 )
 
 == Education
@@ -35,43 +32,44 @@
   dates: "Expected Graduation May 2029",
   degree: "Pursuing Bachelor of Science in Electrical Engineering with Computing",
 
-  consistent: true
+  consistent: true,
 )
-- GPA: Uncalculated (First Year)
+- GPA: 4.75 / 5.0
 
 == Projects
 
 #project(
-  name: "RISC-V Processor",
-  url: "outercloud.dev/blogs/riscv-1",
+  name: "Dawn CPU",
+  url: "outercloud.dev/blogs/riscv-3",
 )
-- Fully functioning RISC-V 32I processor design in Chisel
-- Synthesized design on FPGAs for testing
-- In progress work on out-of-order execution and ASIC tape out
+- Out of Order RISC-V 32I processor design in Chisel
+- Synthesized on FPGAs for emulation
+- Capable of running DOOM at 60+ FPS
 
 #project(
-  name: "Nudge",
-  url: "github.com/outercloudstudio/nudge",
+  name: "GPU",
+  url: "outercloud.dev/blogs/gpu/",
 )
-- Open source fast distributed game runner for MIT Battlecode
-- TypeScript + Websocket networking
-- Go terminal client
+- Extended RISC-V Core with hardware multithreading and vector lanes
+- Accelerated 3D rendering, AI inference, and physics simulation
+- 2nd place overall HackMIT (24 hours)
 
 #project(
-  name: "Vector Engine",
-  url: "github.com/outercloudstudio/Vector-Engine",
+  name: "Reverse ASIC",
+  url: "outercloud.dev/blogs/reverse-asic/",
 )
-- Custom Vulkan animation rendering engine for scriptable motion graphics
-- Written in Rust with low level Vulkan bindings
-
-#project(
-  name: "bridge. IDE",
-  url: "bridge-core.app",
-)
-- Full featured open source IDE for Minecraft Bedrock development
-- Rust backend + Typescript / Vue frontend
+- Recovered logic from the GDS representation of an ASIC
+- Developed custom circuit analysis tools
 
 == Work Experience
+#work(
+  title: "Undergraduate Researcher",
+  company: "Foundations of Machines and Languages Lab, CSAIL, MIT",
+  dates: dates-helper(start-date: "Jun 2026", end-date: "Present"),
+)
+- Full Time 40 Hours / Week (Summer); Part Time 16 Hours / Week (Currently) 
+- Developing improved RTL Compilation Flows for FPGA
+- Implemented a Systolic Array and other designs in HardCaml
 
 #work(
   title: "Minecraft Bedrock Developer",
@@ -79,21 +77,20 @@
   dates: dates-helper(start-date: "Sep 2024", end-date: "Jan 2026"),
 )
 - Part Time 15 Hours / Week
-- Developed official  Minecraft x Disney and Minecraft x Universal DLCs with TypeScript
+- Developed official  Minecraft x Disney and Minecraft x Universal DLCs with TypeScript
 
 #work(
   title: "Minecraft Bedrock Developer",
   company: "Cubed Creations",
   dates: dates-helper(start-date: "Oct 2022", end-date: "Dec 2022"),
 )
-- Part Time 10 Hours / Week
-- Developed gameplay with JSON behaviours, Python, and Molang
+- Part Time 10 Hours / Week; Developed gameplay with JSON behaviours, Python, and Molang
 
 == Awards
-#extracurriculars(activity: "Battlecode 2026 Finalist​", dates: "Jan 2026") \
+#extracurriculars(activity: "MIT Battlecode 2026 Finalist", dates: "Jan 2026") \
 - Lead _3MiceWalkIntoABar_ to finals as first time participants
 - Received 8th place among university teams
-- Developed and open sourced distributed infrastructure for extremely quick bot testing
+- Developed and open sourced distributed infrastructure for fast bot verification
 
 #extracurriculars(activity: "Best Hardware GoatHacks", dates: "Jan 2026") \
 - Developed self hosted live streaming video camera doorbell
@@ -104,7 +101,5 @@
 - High performance C code for rendering a rotating volumetric display
 
 == Skills
+- *Programming Languages*: TypeScript, Rust, OCaml, Python, Go, C, C\#, Java, Lua
 - *Hardware*: FPGA Programming, System Architecture, VLSI / Chip Design, Chisel, RISC-V 32I Assembly, Microcontrollers
-- *Programming Languages*: C, Rust, Python, Go, TypeScript, C\#, Java, Lua
-- *Software and Tools*: Linux, Nix, Git, Vulkan, Blender, Davinci Resolve
-- *Interests*: Quantum Computing, Nanofabrication, Superconducting Circuits
